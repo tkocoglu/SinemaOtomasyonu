@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cinemaOtoV1", "cinemaOtoV1\cinemaOtoV1.csproj", "{DE03F02C-06C6-45E3-A8AA-204B260DF449}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE03F02C-06C6-45E3-A8AA-204B260DF449}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE03F02C-06C6-45E3-A8AA-204B260DF449}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE03F02C-06C6-45E3-A8AA-204B260DF449}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE03F02C-06C6-45E3-A8AA-204B260DF449}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD11BEA9-024B-41F8-9F2C-07971BE55A61}
+	EndGlobalSection
+EndGlobal
